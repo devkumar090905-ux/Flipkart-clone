@@ -1,0 +1,12 @@
+.zoom-kard{
+    transform: trandform 0s ease;
+    cursor: pointer;
+    height: 250px;
+}
+
+.zoom-kard:hover{
+    transform: scale(1.02);
+}
+.link{
+    text-decoration: none;
+}

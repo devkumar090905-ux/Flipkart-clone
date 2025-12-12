@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlipKart</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+  <div class="container-fluid " style="background-color: #F1F2F4;">
+    <!-- nav bar start  -->
+    <div class="row ">
+      <div class="col-sm-12 ">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="img/logo.svg" alt=""></a>
+
+            <form class="d-flex" role="search">
+              <i class="fa-solid fa-magnifying-glass position-absolute pt-2 ms-2"></i>
+              <input class="form-control ps-4" type="search" placeholder="Search for Product,Brands and More"
+                aria-label="Search" style="width: 600px;" />
+
+            </form>
+            <ul class="navbar-nav me-auto ms-5 mb-2 mb-lg-0">
+              <li class="nav-item dropdown">
+                <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  <i class="fa-regular fa-circle-user me-2"></i>Login
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Login with facebook</a></li>
+                  <li><a class="dropdown-item" href="#">Login with facebook</a></li>
+                  <li><a class="dropdown-item" href="#">login with Google</a></li>
+                </ul>
+              </li>
+              <li class="nav-item ms-5">
+                <a class="nav-link active" aria-current="page" href="#"><i
+                    class="fa-solid fa-cart-shopping me-1"></i>Cart</a>
+              </li>
+              <li class="nav-item ms-5">
+                <a class="nav-link active" aria-current="page" href="#"><i class="fa-solid fa-store me-2"></i>Become a
+                  Seller</a>
+              </li>
+              <li class="nav-item my-auto ms-5"><i class="fa-solid fa-ellipsis-vertical "></i></li>
+
+            </ul>
+
+
+          </div>
+        </nav>
+      </div>
+    </div>
+    <!-- nav bar end  -->
+    <!-- cetegory start  -->
+    <div class="row mt-3 bg-light">
+      <div class="col-sm-11 mx-auto">
+        <div class="col-sm float-start mx-2 "><img src="img/r1.webp" class="ms-2 zoom-kard" alt=""><br><b
+            class="text-center">Top
+            offers</b></div>
+        <div class="col-sm float-start mx-3"><img src="img/r2.webp" class="ms-3" alt=""><br><b
+            class="text-center">Mobail & tablet</b></div>
+        <div class="col-sm float-start mx-2"><img src="img/r3.webp" class="ms-3" alt=""><br><b class="text-center">Tv &
+            Appliances</b></div>
+        <div class="col-sm float-start mx-3"><img src="img/r4.webp" class="ms-2" alt=""><br><b
+            class="text-center">Electronics</b></div>
+        <div class="col-sm float-start mx-2"><img src="img/r5.webp" class="" alt=""><br><b
+            class="text-center">Fasion</b></div>
+        <div class="col-sm float-start mx-3"><img src="img/r6.webp" class="ms-2" alt=""><br><b
+            class="text-center">Beauty,food</b></div>
+        <div class="col-sm float-start mx-2"><img src="img/r7.webp" class="ms-2" alt=""><br><b class="text-center">Home
+            & kitchen</b></div>
+        <div class="col-sm float-start mx-3"><img src="img/r8.webp" class="ms-2" alt=""><br><b
+            class="text-center">Furniture</b></div>
+        <div class="col-sm float-start mx-2"><img src="img/r9.webp" class="ms-2" alt=""><br><b class="text-center">Flite
+            Booking</b></div>
+        <div class="col-sm float-start mx-4"><img src="img/r10.webp" class="ms-2"> <br> <b
+            class="text-center ms-3">Glocery</b></div>
+      </div>
+    </div>
+    <!-- cetegory end -->
+    <!-- slider start  -->
+    <div class="row">
+
+      <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+            aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+            aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+            aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+            aria-label="Slide 4"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+            aria-label="Slide 5"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5"
+            aria-label="Slide 6"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/Slider/s1.webp" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="img/Slider/s2.webp" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="img/Slider/s3webp.webp" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="img/Slider/s4.webp" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="img/Slider/s5.webp" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="img/Slider/s6.webp" class="d-block w-100" alt="...">
+          </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+
+    </div>
+    <!-- slider end  -->
+    <!-- mobile start -->
+    <div class="row mt-3 p-0 ps-3">
+      <div class="col-sm-10 mx-auto bg-white ">
+        <div class="row mx-auto mt-3 fs-3 "> Best Deals on Smartphones</div>
+        <div class="row mt-3 ms-3 my-5 bg-white ">
+
+          <div class="row row-cols-5 mx-auto  g-2 items-align-justify">
+
+            <div class="col"><img src="img/Phone/p1.webp" alt="">
+              <p> vivo T4 5g <br><b>from 20499*</p></b>
+            </div>
+            <div class="col "><img src="img/Phone/p2.webp" alt="">
+              <p> Motrola G85 5g <br><b>from 14999*</p></b>
+            </div>
+            <div class="col "><img src="img/Phone/p3.webp" alt="">
+              <p> opp k13 5g <br><b>from 16499*</p></b>
+            </div>
+            <div class="col "><img src="img/Phone/p4.webp" alt="">
+              <p> Realme P3 5g <br><b>from 15999*</p></b>
+            </div>
+            <div class="col "><img src="img/Phone/p5.webp" alt="">
+              <p> Poco F7 5g <br><b>from 29999*</p></b>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="col-sm-2 mt-3"><img src="img/Phone/last.webp" class="w-100 h-100" alt=""></div>
+    </div>
+    <!-- mobile end -->
+    <div class="row">
+      <div class="col-sm-12 ">
+        <h3 class="ms-2">Furniture top Deals</h3>
+      </div>
+      <div class="row row-cols-6 mt-4 items-align-justify text-center">
+        <div class="col"><img src="img/furniture/f1.webp" alt="">
+          <br>
+          <p>wardrobe <br><b>form 5490*</b></p>
+        </div>
+        <div class="col"><img src="img/furniture/f2.webp" alt="">
+          <br>
+          <p> Daining Table<b><br> upto 30% discount</b></p>
+        </div>
+        <div class="col"><img src="img/furniture/f3.webp" alt="">
+          <br>
+          <p>serface cleaner <b> <br>min 40% Off</b></p>
+        </div>
+        <div class="col"><img src="img/furniture/f4.webp" class="w-100 h-50" alt="">
+          <br>
+          <p> tawas<b><br>Min 50% of</b></p>
+        </div>
+        <div class="col"><img src="img/furniture/f5.webp" alt="">
+          <br>
+          <p>Dinner sets <br><b>from 499*</b></p>
+        </div>
+        <div class="col"><img src="img/furniture/f6.webp" alt="">
+          <br>
+          <p>sofa cover <b><br>form 399*</b></p>
+        </div>
+      </div>
+    </div>
+    <!-- cards starts  -->
+    <div class="row ">
+      <div class="row row-cols-3 ps-3 pe-0">
+        <div class="col"><img src="img/Cards/c1.webp" class="h-100 w-100 card-img-top zoom-kard" alt=""></div>
+        <div class="col"><img src="img/Cards/c2.webp" class="h-100 w-100 card-img-top" alt=""></div>
+        <div class="col"><img src="img/Cards/c3.webp" class="h-100 w-100 card-img-top" alt=""></div>
+      </div>
+      <div class="row row-cols-3 mt-3 ps-3 p-0">
+        <div class="col"><img src="img/Cards/c4.webp" class="h-100 w-100" alt=""></div>
+        <div class="col"><img src="img/Cards/c5.webp" class="h-100 w-100" alt=""></div>
+        <div class="col"><img src="img/Cards/c6.webp" class="h-100 w-100" alt=""></div>
+      </div>
+    </div>
+    <!-- cards end  -->
+    <!-- featured Brands start -->
+    <div class="row">
+      <div class="col-sm-12">
+        <h3 class="mt-4 md-2 ms-2">Featured Brands</h3>
+        <div class="row row-cols-3">
+          <div class="col"><img src="img/Cards/b1.webp" class="h-100 w-100" alt=""></div>
+          <div class="col"><img src="img/Cards/b2.webp" class="h-100 w-100" alt=""></div>
+          <div class="col"><img src="img/Cards/b3.webp" class="h-100 w-100" alt=""></div>
+        </div>
+      </div>
+    </div>
+    <!-- featured Brands end -->
+    <!-- row 10 faction top Deals start -->
+    <div class="row mt-3">
+      <div class="col-sm-4">
+        <div class="col-sm-12 ms-2">
+          <h3>Fashion's Top Deals </h3>
+        </div>
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f1.webp" class="card-img-top my-4" alt="">
+              <b class="card-title">Men’s Slippers & .....</b>
+              <p class="card-title text-success">Men’s Slippers & Flip-Flops</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f2.webp" class="card-img-top w-75 ms-4 mt-2" style="height:115px;" alt="">
+              <b class="card-title">Men's T-shirts</b>
+              <p class="text-success card-title">Min. 50% Off</p>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f3.webp" class="card-img-top w-75 ms-4 " style="height: 120px;" alt="">
+              <b class="card-title">Womane's Sarees</b>
+              <p class="card-title text-success">Bestsellers</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f4.webp" class="card-img-top  w-75 ms-4" style="height: 120px;" alt="">
+              <b class="card-title">Casual Shirts</b>
+              <p class="card-title text-success">Special offers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-4 ">
+        <div class="col-sm-12 ">
+          <h3>Tranding Gadgets & Appliances</h3>
+        </div>
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f5.webp" class="card-img-top my-4 w-50 mx-auto" style="height: 76px;" alt="">
+              <b class="card-title">Shavers</b>
+              <p class="card-title text-success">Min. 50% Off</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f6.webp" class="card-img-top my-4 w-75 ms-4" style="height: 76px;" alt="">
+              <b class="card-title">Cameras</b>
+              <p class="card-title text-success">Min. 30% off</p>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="row">
+            <div class="col-sm-6">
+              <div class="card text-center">
+                <img src="img/Fashion/f7.webp" class="card-img-top my-4 w-50 mx-auto " style="height: 76px;" alt="">
+                <b class="card-title">Shavers</b>
+                <p class="card-title text-success">Min. 50% Off</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card text-center">
+                <img src="img/Fashion/f8.webp" class="card-img-top my-4 w-75 ms-4" style="height: 76px;" alt="">
+                <b class="card-title">Cameras</b>
+                <p class="card-title text-success">Min. 30% off</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="col-sm-4 ">
+        <div class="row ">
+          <img src="img/Fashion/F9.webp" class="w-100 " style="height: 440px;" alt="">
+        </div>
+      </div>
+    </div>
+    <!-- row 10 faction top Deals end -->
+    <!-- row 11 domestik flite start  -->
+    <div class="row mt-2">
+      <div class="col-sm-12">
+        <img src="img/domestic.webp" class="w-100">
+      </div>
+    </div>
+    <!-- row 11 domestik flite end  -->
+
+    <!-- row 12 card start  -->
+    <div class="row ">
+      <div class="row mt-2 gx-2">
+        <div class="col-sm-4 float-start "><img class="w-100" src="img/Cards/c7.webp" alt=""></div>
+        <div class="col-sm-4 float-start "><img class="w-100" src="img/Cards/c8.webp" alt=""></div>
+        <div class="col-sm-4 float-start  "><img class="w-100 " src="img/Cards/c9.webp" alt=""></div>
+      </div>
+      <div class="row mt-2 gx-2">
+        <div class="col-sm-4 float-start "><img class="w-100" src="img/Cards/c10.webp" alt=""></div>
+        <div class="col-sm-4 float-start "><img class="w-100" src="img/Cards/c11.webp" alt=""></div>
+        <div class="col-sm-4 float-start  "><img class="w-100 " src="img/Cards/c12.webp" alt=""></div>
+      </div>
+    </div>
+    <!-- row 12 card end  -->
+    <!-- row 13 home decor start  -->
+    <div class="row mt-3">
+      <div class="col-sm-4">
+        <div class="col-sm-12 ms-2">
+          <h3>Fashion's Top Deals </h3>
+        </div>
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f10.webp" class="card-img-top my-4 w-50 mx-auto" style="height: 75px;" alt="">
+              <b class="card-title">Choppers & Slicers</b>
+              <p class="card-title text-success">Min. 50% off</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f11.webp" class="card-img-top w-75 ms-4 mt-2" style="height:115px;" alt="">
+              <b class="card-title">Wall Clocks</b>
+              <p class="text-success card-title">Min. 50% Off</p>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f12.webp" class="card-img-top w-75 ms-4 " style="height: 120px;" alt="">
+              <b class="card-title">Bulbs</b>
+              <p class="card-title text-success">Bestsellers</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f13.webp" class="card-img-top mt-2 w-75 ms-4" style="height: 115px;" alt="">
+              <b class="card-title">Casual Shirts</b>
+              <p class="card-title text-success">Special offers</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-4 ">
+        <div class="col-sm-12 ">
+          <h3>Tranding Gadgets & Appliances</h3>
+        </div>
+        <div class="row">
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f14.webp" class="card-img-top my-4 w-50 mx-auto" style="height: 76px;" alt="">
+              <b class="card-title">Shavers</b>
+              <p class="card-title text-success">Min. 50% Off</p>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="card text-center">
+              <img src="img/Fashion/f15.webp" class="card-img-top my-4 w-75 ms-4" style="height: 76px;" alt="">
+              <b class="card-title">Cameras</b>
+              <p class="card-title text-success">Min. 30% off</p>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="row">
+            <div class="col-sm-6">
+              <div class="card text-center">
+                <img src="img/Fashion/f16.webp" class="card-img-top my-4 w-50 mx-auto " style="height: 76px;" alt="">
+                <b class="card-title">Shavers</b>
+                <p class="card-title text-success">Min. 50% Off</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="card text-center">
+                <img src="img/Fashion/f17.webp" class="card-img-top my-4 w-75 ms-4" style="height: 76px;" alt="">
+                <b class="card-title">Cameras</b>
+                <p class="card-title text-success">Min. 30% off</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="col-sm-4 ">
+        <div class="row ">
+          <img src="img/Fashion/F18.webp" class="w-100 " style="height: 430px;" alt="">
+        </div>
+      </div>
+    </div>
+    <!-- row 13 home decor end  -->
+    <!-- weiting start  -->
+    <div class="row">
+      <div class="row bg-light mx-3">
+
+        <div class="fw-bold">Top Stories : Brand Directory</div>
+
+        <div class="mt-4 "> MOST SEARCHED ON FLIPCART :
+          <span><a href="" class="link "> Aadi Sari | Nothing Phone | vivo X200 Fe | vivo X Fold 5 | MOTOROLA Edge 60 5G
+              | SAMSUNG GAlaxy S25 Edge | MOTOROLA Razr 60 | CMF Phone 2 Pro | Google Pixel 9A | SAMSUNG F16 | Mobile |
+              POCO M7 |
+              iPhone 16e | SAMSUNG GAlaxy S25 Ultra | SAMSUNG GAlaxy S25 plus | iPhone 16 | iPhone 16 Plus | iPhone 16
+              Pro | iPhone 16 Pro Max | Vivo V50 | OPPO Reno 13 Pro | POCO X7 | realme 14 Pro Plus | REDME 12 | OPPO
+              Find X6 | Flipcart
+              Exchange | Sell Old Phone |Nothing Phone 2A Plus | CMF by Nothing Phone 1 | Infinte Note 40 Pro 5G |
+              iphone 15 | Infinte Note 40 5G | iphone 15 Plus | vivo X Fold Pro | MOtorola g04s | Vivo x 100 | Oneplus
+              Nord CE 30 | iPhone Flip 5 |
+              SAMSUNG Ford5 | Flipcart Axis Bank Super Elite Credit card | 5G Mobile Phones | Moto Edges 40 | Grievance
+              Redressel | Help Centre | Track Orders | Manage Orders | Return Orders | Gift-cards Store | Flipcart Axis
+              Bank Credit Card |
+            </a>
+            <br />
+
+            <span class="fs-6"> MOBILE :<a href="" class="link"> </span>Motorola g64 5G | OPPO Reno 12 | OPPO Phone 12 |
+            Motorola Edge 50 Fusion | REDMI 12 5G | REDME Note | 13 5G | Realme 12+ 5G | POCO C65 | MOtorola G84 |
+            Realme C53 | Infnix Smart 8 | Smasung galaxy S21 FE 5G Qualcomm | vivo s23|
+            SUMSANG galaxy S24 5G | ipnone | |Nothing Phone 2A Plus | CMF by Nothing Phone 1 | Infinte Note 40 Pro 5G |
+            iphone 15 | Infinte Note 40 5G | iphone 15 Plus | vivo X Fold Pro | MOtorola g04s | Vivo x 100 | Oneplus
+            Nord CE 30 |
+            Iphone 12 Pro 512GB | iPhone 12 128GB | Smasung galaxy S21 FE 5G | Infinix HOT 30i | Realme 10 Pro 5G |
+            REDME Note 12 Pro 5G | Motorola 5g Phone | REalme 5g| Apple 5g Phone | OPPO 5G Phones | Oneplus 5g Phones |
+            Vivo 5g phones |
+            Moto Edges 40 | Grievance Redressel | Help Centre | Track Orders | Manage Orders | Return Orders |
+            Gift-cards Store | Flipcart Axis Bank Credit Card |
+            </a>
+            <br />
+
+
+            <span class="fs-6">CAMERA :<a href="" class="link"> </span> GoPro Action Cameras | Nikon Cameras | Canon
+            Camera | Sony Camera | Canon DSLR | Nikon DSLR
+            </a>
+            <br />
+            <span class="fs-6">LAPTOP :<a href="" class="link"> </span> AXis ROG Ally | MacBook Pro M2 | Premium Laptop
+            | ASUS ROG Strix SCAR 16 (2023) Core i9 13th Gen | ASUS ROG Zephyrus M16 (2023) Core i9 13th Gen | Help
+            Centre | Track Orders | Manage Orders | Return Orders |
+            Apple Laptops | Acer Laptops | Lenovo Laptop | Dell Laptops | Asus Laptop | HP Laptops | Gaming Laptops | 2
+            in 1 Laptops | laptops | Dell letest laptops 2023 | Hp Latest Laptops 2022 | Lenovo Laptop | Dell Laptops |
+            Asus Laptop | HP Laptop
+            </a>
+            <br />
+            <span class="fs-6">TVS : <a href="" class="link"> </span> Sony TV | LG TV | TV | 43 inch TV | 50 Inch TV |
+            55 Inch TV | 65 Inch TV | 75 Inch TV | LED TV | OLED TV | QLED TV
+            </a>
+            <br />
+            <span class="fs-6">LARGE APPLICATIONS : <a href="" class="link"> </span> Television | Washing Machine |
+            Refigerators | Air Conditions | Coffee Machine Electric Cooker | Elecric Jugs | Irons | Indections | Mixxi |
+            Traval Cttles | Phone Chargers | Phone Covers |
+            Water Purifiers | Fan | AC | Vacum Cleanirs | Electic Khife | Washing Machine | Refigerators | Air
+            Conditions |
+            </a>
+            <br />
+            <span class="fs-6"> CLOTHING : <a href="" class="link"> </span>Sari | men's Jeans | Green Bridal Lahenga |
+            Tops | Doctor Appron | Men's Footwers | Bridal Blous | Men's Sliipers |Women's Slipers | Kids Slippers |Kids
+            Frock | Plazzo | Pents |Red Pants | white Pants | green pants |
+            Designer Blous | Shervani | Chunnaris | Girl's Top | Designer Salvaar Suite | COtton Souite Salvar | Ethnic
+            Wear | Blouse Back Design | Jodhpur design |Lancha | Bridal Lehanga | Bridal Frieds Lahenga | Bridal Best
+            Friend Lehenga | Rajasathasni Clothes |
+            Crop Top | Gowns | Bras | men's Jeans | Green Bridal Lahenga | Tops | Doctor Appron | Men's Footwers |
+            Bridal Blous | Men's Sliipers |Women's Slipers | Kids Slippers |Kids Frock | Plazzo | Pents |Red Pants |
+            Kurties | Mens Under Garments | Men's Shoes |
+            Blous Back Design | Georgette Saris | Ethnic Wears
+            </a>
+            <br />
+            <span class="fs-6"> Footwears : <a href="" class="link"></span> Adibas Shoes | Reebook Shoes | Puma Shoes |
+            Boots | Bata Shoes | Crocs | Woodland Shoes | Skencher Shoes | Sneakers | Women Boots | Spots Shoes |
+            Loafers | Sandals | Formal Shoes | Schaai Shoes | Puma Shoes | Boots |
+            Bata Shoes | Schools Shoes | School Sports Shoes
+            </a>
+            <br />
+            <span class="fs-6"> BEST SELLING ON FLIPCART : <a href="" class="link"></span> Phone Pay Groccery Voucher |
+            Hand wash | Soap | Cashew Nuts | Sunflower olis | Eggs | Toilet Cleaner | Harpic Toilet Cleaner | Dattol
+            Shop | Musturd Oil | Biscuites | Cheese | Cakes | Lolipops |
+            Cotton Candy | Puls Toffee | Calculators | Mask | bags | Best Air Cooler | Super air cooler | Portable Air
+            cooler | Nutri Blanders | Books | Toys | Candles | Helmets | Wall Cooks | Baby Food | Lipistic | Chocolets |
+            Gold Coins | Wallet | Earrings | Nosepins
+            | Braclets | Nail pants | Rings | Bangles | Payals | Kalava | Necklace | Blush | Eye liner | Sunscream |
+            Hair Remover | Sanatory Pads | Eye Lashes
+            </a>
+            <br />
+            <span class="fs-6"> FURNITURE :<a href="" class="link"> </span> Sofa | Bads | Chairs | Tables | Cooler |
+            Dining Sets | Office Chairs | Bean Bags | Computer Tables | Study table | Kids Chairs | Kids Tables | Red
+            Sofa | White Sofa | Green Sofa | Black Sofa | Brown Sofa | Bekfitts Bads |
+            Double Bads
+            </a>
+            <br />
+            <span class="fs-6"> BGMH : <a href="" class="link"></span> Shoaps | Shamppo | Crichmas Gifts | Tops | Doctor
+            Appron | Men's Footwers | Bridal Blous | Men's Sliipers |Women's Slipers | Kids Slippers |Kids Frock |
+            Plazzo | Pents |Red Pants | Kurties | Mens Under Garments
+            | Reebook Shoes | Puma Shoes | Boots | Bata Shoes | Crocs | Bangles | Payals | Kalava | Necklace | Blush |
+            Eye liner | Sunscream
+            </a>
+            <br />
+            <br />
+            <br />
+
+          </span>
+
+          <div class="fw-bold">Flipcart :The One Stop Shopping Destination</div>
+          <br />
+
+          <span class="link">
+
+            Ecommerce is revolutionizing the way we all shop in thaia. Why do you want to non from one store to another
+            in search of the latest phone when you can find it on tersinge of Nerally notes, Farmas everythas ya megins,
+            from sending electronics like laptops, tablets
+            , smartphones, and mobil messories to vogue tavan staples bice shoes clotting on Westyle accessories, from
+            modern tantae ve set date sour life exsy like washing machines, TVs, ACs, mixar grinder juicers and other
+            sure-saviny kitchen and small appliances from some furnishings
+            like cushion covers, mathestos and bodа по вуз апопцься новь, не gotten You πριοιτ, and you can stay essured
+            about finding them all here. For those of you with mratic working hours, Flinkert is your bestbet. Shop in
+            your Pile, at night or in the wee hours of the mosing This com
+            What's more, with our year-round shooping festivala and event, our prices a e freastible. Wiene sure your
+            find yourself ploiting us more than wise you had in mind. If you are wonder wihy you shout shop foarte
+            avelabre to you, well, the below will answer your questions,
+            Flipkart Plus A wons of imisess posubites awaits you - Filipkart Plus was lociostarted as sieyw/ty roward
+            programme tur altsrégie customers at zero subscr on fere. All you need is 500 ms to be sport Ferry 100 nes
+            sont order, tus members earns & supercoins & non-plus
+            memberseam 2 supe/toiss. Early access sang sales ano sicut fest wel exchange afters and pyrity customer
+            service we the toptanefits to you monefWaar's more, you cas even use the Flipitart supercoins for a number
+            of neciting vervices, An annus Zomato Gold member shko
+            An anvius Hotstar Premium membershipDeans plus subscriptionRapees 550 instant discount on flights ongoCheck
+            out www.ka/Loomplusal offers for the entire list. Terms and conditions applyNo Cost EMI
+
+            <br />
+
+            <div class="fw-bold fs-6">Flipcart plus </div>
+
+            Is an attempt to make regh-end products accessible to a, our No Cost EMI olan enables you to sormus under
+            EMI, without shelling cut any processing fee. App-ceb waters, you can now shop without burning shale in your
+            packet.
+            If you've been ayeing a product for a long time.Mobile Exchange Offers
+            time, chances arait may be an for ano MASAPI Toons appEMI on Debit Cards
+            <br />
+            Do you row debit cars holders sccount for 71.38 crare in the country,
+            <br />
+            wewe there are only 3.16 core great des saling Mon Cardslys with
+            <br />
+            hongtowary and conortons andly. monthly can flow. At present,
+            <br />
+            we have a strong password Аль Вик, НОГО Ви,
+
+            <div class="fw-bold fs-6">No Cost EMI </div>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptate, officiis provident, excepturi ducimus
+            iste consequuntur sunt pariatur omnis laudantium dolor alias? Maxime adipisci officia non quasi placeat
+            earum blanditiis excepturi? Lorem ipsum dolor sit amet consectetur, adipisicing elit. Debitis nulla illum
+            quos iste iusto, sequi cum eum aliquid facere deserunt animi minima! Eius quasi velit repellat saepe
+            veritatis! Quos, illo!
+
+            <div class="fw-bold fs-6">EMI on Debit cards </div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, voluptate repellendus minima dolorem
+            provident aliquam soluta dolorum impedit quo harum illum alias laborum reiciendis. Omnis hic corporis magni
+            nemo alias?
+            Vitae consequuntur laboriosam fugiat animi aperiam neque architecto, amet veritatis doloribus, perspiciatis
+            incidunt mollitia. Ea dolorum, illo est sapiente non dolore itaque tempora fugit libero quaerat,
+            necessitatibus at veniam velit?
+
+            <div class="fw-bold fs-6">Mobile Exchange Offers </div>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis, dicta dolore reprehenderit atque earum
+            eaque maxime velit error quia totam cum adipisci dignissimos expedita est. Eligendi quibusdam obcaecati vel
+            tempore.
+            Unde iste eos sunt at, fugiat iure maxime repellendus esse consectetur exercitationem architecto quis ad.
+            Culpa eos tenetur soluta recusandae quas molestias iure dolores delectus suscipit. Alias facere cum nisi.
+            Iure harum unde amet delectus necessitatibus quod deserunt rerum iusto cumque exercitationem eveniet sit
+            blanditiis, deleniti animi ipsum dolorum facilis officiis, at beatae qui natus saepe aperiam. Quasi, saepe
+            soluta.
+
+            <div class="fw-bold fs-6">What can you by from Flipcart </div>
+            <div class="fw-bold fs-6">Mobile Phones</div>
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat perspiciatis eaque enim asperiores nam est
+            ullam, tenetur, dolore nulla fugit, excepturi ea recusandae obcaecati. Inventore perferendis placeat
+            eligendi iusto quas!
+            Nam quibusdam doloribus modi omnis ea quas in delectus aut accusantium. Dignissimos, facilis aliquam!
+            Repellat ullam provident quod sunt fugit, nam et architecto eius molestias, esse deserunt eos labore beatae!
+            Laboriosam, sit voluptas velit officia vitae odio explicabo culpa, dolor pariatur architecto saepe, iusto
+            qui ex. Iure deleniti et necessitatibus distinctio quod hic perferendis fugit recusandae? Unde similique
+            aliquam illo.
+
+
+            <div class="fw-bold fs-6">HOME AND FURNITURE </div>
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum nisi, iure, dolores cupiditate aliquid quas
+            eveniet nostrum animi labore quibusdam ullam debitis id velit quisquam necessitatibus beatae nihil
+            dignissimos cumque.
+            Ullam cupiditate quisquam consequatur delectus modi voluptatum dolorem tempore cum? Nam, mollitia odio fugit
+            consectetur labore repellendus quisquam animi, deserunt distinctio nihil quis, voluptas reprehenderit totam
+            blanditiis veritatis quae necessitatibus.
+            Nisi iste itaque eveniet nesciunt sit earum a cum quod molestiae, necessitatibus unde dolor maiores
+            quibusdam dolorem, soluta, facere nam dolores saepe vitae accusantium sequi distinctio doloribus harum?
+            Temporibus, fugiat!
+            <br />
+            Accusamus enim, iusto, cum at natus explicabo repudiandae consequuntur labore animi reprehenderit delectus
+            nostrum totam reiciendis tenetur recusandae unde obcaecati incidunt dignissimos
+            <br />
+            voluptates eveniet facere corporis eaque neque nobis. Voluptatem.
+
+            <div class="fw-bold fs-6">Groccery And Supermarket </div>
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis eos dolores, nemo nisi cum eum quo natus
+            placeat vitae accusamus possimus ab, reiciendis, recusandae omnis laudantium cumque illo beatae voluptatem.
+            Facilis, nemo fugit itaque adipisci, perspiciatis officiis, velit sed molestiae eligendi provident quam
+            voluptatum dicta. Veritatis, unde! Fuga laudantium aliquam, reiciendis deserunt itaque voluptas ratione,
+            alias doloribus rerum amet odit!
+            Hic, iste vero! Illo, voluptatum culpa. Autem similique, incidunt molestiae iure voluptatibus perferendis
+            eos sunt unde laborum a dolorem praesentium modi alias fuga et odio aut accusamus temporibus id iste.
+
+
+
+
+
+          </span>
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+      </div>
+    </div>
+    <!-- weiting end  -->
+
+    <!-- footer start  -->
+    <div class="row mt-3" style="background-color: #212121;">
+      <div class="row">
+        <div class="col-sm-6 mt-5 float-start">
+          <div class="col-sm-10 mx-auto">
+            <div class="col-sm-3  float-start" style="font-size: 12px;">
+              <h6 class="" style="color: grey;">ABOUT</h6>
+              <p class="text-light">Content Us</h5>
+                <br>
+                About us
+                <br>
+                Careers
+                <br>
+                Flipkart story
+                <br>
+                Press
+                <br>
+                Corprate Information
+              </p>
+            </div>
+            <div class="col-sm-3 float-start" style="font-size: 12px;">
+              <p style="color: grey;">GROPS COMPANIES</p>
+              <p class="text-light ">
+                Myntra <br>cleartrip <br>
+                Shopcy
+              </p>
+            </div>
+            <div class="col-sm-3 float-start" style="font-size: 12px;">
+              <p style="color: grey;">HELP</p>
+              <p class="text-light">
+                Patment <br> Shipping <br>
+                Cancellation & Returns <br>
+                FAQ
+              </p>
+            </div>
+            <div class="col-sm-3 float-start" style="font-size: 12px;">
+              <p style="color: grey;">CONSUMER POLICY</p>
+              <p class="text-light ">
+                Cancellation & Returns <br>
+                Terms Of Use <br>
+                Security <br>
+                Privacy <br>
+                Sitemap <br>
+                Grievance Redressal <br>
+                EPR Compliance</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 mt-5 border-start ">
+          <div class="col-sm-11 mx-auto">
+            <div class="col-sm-6 float-start">
+              <h6 style="color:grey">Mail Us:</h6>
+              <p class="text-light" style="font-size: 12px;;">
+                Flipkart Internet Private Limited, Buildings Alyssa, Begonia & Clove Embassy Tech Village, Outer Ring
+                Road, Devarabeesanahalli Village, Bengaluru, 560103, Karnataka, India <br>
+                <br>
+
+                Social: <br>
+
+                <i class="fa-brands fa-facebook  "></i>
+                <i class="fa-brands fa-youtube ms-3"></i>
+                <i class="fa-brands fa-instagram ms-3"></i>
+              </p>
+            </div>
+            <div class="col-sm-6 float-start">
+              <h6 style="color: grey;" style="font-size: 12px;"> Registered Office Address</h6>
+              <p class="text-light">
+                Flipkart Internet Private Limited, Buildings Alyssa, Begonia & Clove Embassy Tech Village, Outer Ring
+                Road, Devarabeesanahalli Village, Bengaluru, 560103, Karnataka, India
+
+                CIN: U51109KA2012PTC066107
+
+                Telephone: 044-45614700/044-67415800
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-5 border-top ">
+        <p class="ms-3 me-3 text-light mt-4"><i class="fa-solid fa-shop " style="color:yellow;"></i> Become a Seller <i
+            class="fa-solid fa-meteor ms-5" style="color: yellow;"></i>
+          Advertise<i class="fa-solid fa-gift ms-5"></i> Gift Card<i class="fa-solid fa-question ms-5"
+            style="color: yellow;"></i> Help Center
+          <i class="fa-solid fa-copyright ms-5" style="color: yellow;"></i> 2007-2025 Flipkart.com
+          <span class="ms-5"></span> <span class="ms-5"></span>
+          <img src="img/payment/visa.svg" alt="">
+
+        </p>
+      </div>
+    </div>
+    <!-- footer end  -->
+
+
+  </div>
+  <script src="js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
